@@ -15,7 +15,8 @@ y=bin(x)
 print(y)
 ```
 ## Output
-![Uploading image.png…]()
+<img width="355" height="192" alt="image" src="https://github.com/user-attachments/assets/d054d0d2-dc4d-47cf-9a4f-bc00f19fbecd" />
+
 
 
 ## Result
